@@ -5,3 +5,7 @@
 #### 3. Speculative Decoding 
 
 #### 4. Zero-Order Optimization 
+
+#### 5. Inference-Time Reasoning (Q: Is it different to Training-Time Reasoning?) 
+
+#### 6. Active Learning 
